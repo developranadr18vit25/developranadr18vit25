@@ -19,7 +19,7 @@ I am actively working on Node.js, Express, React, and MongoDB to build full-stac
 
 
 PROJECTS :
-Here are some projects I have already built:|
+Here are some projects I have already built:
 1) JobX : JobX is a backend authentication and user management system built using Node.js. The goal of this project is to serve as the foundation of a full job portal platform where users can create accounts, browse jobs, and apply for opportunities.
 
 This project is currently under active development, with the backend being designed and integrated with MongoDB. The frontend and additional features will be developed in the upcoming stages.
