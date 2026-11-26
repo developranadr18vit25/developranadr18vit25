@@ -1,45 +1,68 @@
-Hi, I'm Dhruv 
+# Hi, I'm Dhruv 👋
 
-I'm a BTech CSE student at VIT Vellore, passionate about full-stack development, web technologies, and solving real-world problems through code.
+I'm a **B.Tech Computer Science and Business Systems undergraduate at VIT Vellore**, interested in building scalable software, exploring AI/ML, and solving challenging problems through code.
 
-I aim to become a professional-level software engineer and gain international experience in the tech industry.
+I'm passionate about **Software Engineering, Full-Stack Development, Data Structures & Algorithms, and Agentic AI**. I enjoy understanding how systems work under the hood and turning ideas into practical, real-world applications.
 
+My long-term goal is to grow into a well-rounded software engineer and gain experience building impactful technology on a global scale.
 
-SKILLS :
+## 🛠️ Tech Stack & Skills
 
-Frontend: HTML, CSS, JavaScript, React.js
-Backend: Node.js, Express.js
-Database: MongoDB (in progress)
-Other: Git, GitHub, REST APIs, Deployment basics, DSA in C++
+- **Languages:** C++, JavaScript, Python
+- **Frontend:** HTML, CSS, React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Databases:** MongoDB, ChromaDB
+- **AI/ML:** LangChain, LangGraph, RAG, Agentic AI
+- **Developer Tools:** Git, GitHub, VS Code
+- **Problem Solving:** DSA in C++, LeetCode, Competitive Programming
 
+## 🚀 Currently Exploring
 
-Currently Learning
+- Building full-stack applications using the MERN stack.
+- Developing AI-powered applications using LLMs, RAG, and multi-agent architectures.
+- Exploring LangChain and LangGraph for building agentic workflows.
+- Strengthening DSA, problem-solving, and competitive programming skills.
+- Learning software engineering fundamentals and building production-oriented projects.
 
-I am actively working on Node.js, Express, React, and MongoDB to build full-stack applications. Once I gain hands-on experience, I will be posting projects demonstrating my skills on this profile.
+## 💻 Featured Projects
 
+**1. PRism – AI-Powered GitHub PR Reviewer** *(In Development)*
 
-PROJECTS :
-Here are some projects I have already built:
-1) JobX : JobX is a backend authentication and user management system built using Node.js. The goal of this project is to serve as the foundation of a full job portal platform where users can create accounts, browse jobs, and apply for opportunities.
+An agentic AI application designed to analyze GitHub Pull Requests from a business perspective. Goes beyond code-level review to explore business impact, customer experience, and potential risks using repository context and AI-driven analysis.
 
-This project is currently under active development, with the backend being designed and integrated with MongoDB. The frontend and additional features will be developed in the upcoming stages.
+**2. JobX – Full-Stack Job Portal**
 
-2) SkyCast: 5-day weather forecast app using OpenWeather API
+A MERN-based job portal designed to connect applicants and recruiters, featuring authentication, role-based access, and job management functionality.
 
-3) Recipe Finder: Search recipes using TheMealDB API
+**3. SkyCast**
 
-4) NewsMonkey: React news app with infinite scrolling
+A weather application providing 5-day forecasts using the OpenWeather API.
 
-5) TextUtils: Text editing and analysis tool with dark/light mode
+**4. Recipe Finder**
 
-More projects will be added as I work on Node.js, Express, React, and MongoDB.
+A recipe discovery application powered by TheMealDB API.
 
+**5. NewsMonkey**
 
+A React-based news application featuring category-based news browsing and infinite scrolling.
 
-Connect with me :
+**6. TextUtils**
 
-LinkedIn: www.linkedin.com/in/dhruv-rana-6bb9522ab
+A text manipulation and analysis tool with dark and light themes.
 
-GitHub: developranadr18vit25
+## Communities
 
-If you like my work, feel free to star my repositories!
+- **Google Developer Groups (GDG), VIT Vellore** – Backend Domain
+- **CodeChef VIT** – Competitive Programming
+
+##  Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/drvit25_18/)
+- [Codeforces](https://codeforces.com/profile/Dr_29_cf_300)
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Dhruv Rana](https://www.linkedin.com/in/dhruv-rana-6bb9522ab/)
+- **GitHub:** [@developranadr18vit25](https://github.com/developranadr18vit25)
+
+Always open to learning, collaborating, and building interesting things. Feel free to explore my repositories!
